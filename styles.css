@@ -1,0 +1,61 @@
+* { box-sizing: border-box; font-family: system-ui, Arial, sans-serif; }
+
+/* Configuración básica */
+body { margin: 0; padding: 16px; background: #f6f7f9; color: #222; }
+.app {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px 18px;
+  position: relative;
+  margin-bottom: 56px;
+}
+h1 { margin: 0 0 12px; font-size: 1.5rem; text-align: center; }
+
+/* Formulario */
+form { display: flex; gap: 8px; margin-bottom: 12px; }
+form input { flex: 1; padding: 8px 10px; font-size: 1rem; border: 1px solid #c9c9c9; border-radius: 4px; outline: none; }
+form input:focus { border-color: #2563eb; outline: 2px solid #2563eb33; outline-offset: 0; }
+form button { padding: 8px 12px; border: none; background: #2563eb; color: #fff; border-radius: 4px; cursor: pointer; font-weight: 600; }
+form button:hover { background: #1e4fb9; }
+
+/* Lista y tareas */
+#task-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.task { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: #fafafa; border: 1px solid #e1e5ea; border-radius: 6px; }
+.task.completed { color: #666; text-decoration: line-through; background: #f0f2f5; }
+.task button { border: 1px solid #d9d9d9; background: #fff; color: #444; padding: 4px 8px; border-radius: 4px; font-size: 0.9rem; cursor: pointer; }
+.task button:hover { background: #f3f4f6; }
+.task .delete-btn { color: #b42323; }
+.task .delete-btn:hover { background: #ffecec; }
+
+.task label { flex: 1; cursor: text; padding: 2px 4px; border-radius: 4px; }
+
+
+.task input[type="text"],
+.task .edit-input { flex: 1; padding: 6px 8px; font-size: 0.95rem; border: 1px solid #b7c0cc; border-radius: 4px; }
+.task.editing .edit-input { outline: 2px solid #2563eb33; }
+
+/* Estados */
+.empty { text-align: center; margin-top: 10px; color: #6b7280; display: none; }
+
+/* Botones de eliminar las completadas y elimitar todas*/
+.footer {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  position: absolute;
+  right: 0;
+  bottom: -48px; 
+  margin-top: 0;
+}
+.footer button {
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.footer button:hover { background: #f3f4f6; }

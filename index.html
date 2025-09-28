@@ -1,0 +1,41 @@
+<!-- UCJC - Cuarto año - Ingeniería informática - Marcos Sánchez Morales -->
+<!-- Práctica 1 - Desarrollo Multiplataforma -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lista de tareas - Marcos Sánchez Morales</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Link al archivo styles.css -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+
+<body>
+  <!-- Definimos el main con todo lo esencial de la aplicación -->
+  <main class="app">
+    <h1>Lista de tareas - Marcos Sánchez Morales</h1>
+
+    <!-- Formulario con las tareas para añadirlas -->
+    <!-- No permite que se autocompleten las tareas -->
+    <form id="task-form" autocomplete="off">
+      <input id="task-input" type="text" placeholder="Escribe una tarea" />
+      <button type="submit" id="add-btn">Añadir</button>
+    </form>
+
+    <!-- Lista donde que procesa las tareas (con forma de tabla) -->
+     <!-- Detecta si no hay tareas, y si las hay, las pone abajo -->
+    <ul id="task-list"></ul>
+    <div class="empty" id="empty-msg">No hay tareas.</div>
+    <div class="footer">
+
+      <!-- Botones de eliminar las completadas y eliminar todas -->
+      <button id="clear-finished">Eliminar completadas</button>
+      <button id="clear-all">Eliminar todas</button>
+    </div>
+  </main>
+
+  <!-- Script app.js con toda la lógica  en JavaScript -->
+  <script src="app.js"></script>
+</body>
